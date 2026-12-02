@@ -27,7 +27,12 @@ export const PROFILE = {
 export const SOCIALS = [
   { label: 'Telegram', url: 'https://t.me/imsahilansarii', icon: 'send' },
   { label: 'GitHub', url: 'https://github.com/imsahilansarii', icon: 'code' },
+  { label: 'Instagram', url: 'https://instagram.com/imsahilansarii', icon: 'photo_camera' },
+  { label: 'X (Twitter)', url: 'https://x.com/imsahilansarii', icon: 'tag' },
+  { label: 'Reddit', url: 'https://reddit.com/u/imsahilansarii', icon: 'forum' },
+  { label: 'YouTube', url: 'https://youtube.com/@imsahilansarii', icon: 'play_circle' },
 ];
+
 
 // Naya project add karne ke liye bas yahan ek object copy-paste karein
 export const PROJECTS: Project[] = [
