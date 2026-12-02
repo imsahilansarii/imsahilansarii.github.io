@@ -1,12 +1,3 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  -webkit-tap-highlight-color: transparent;
-  -webkit-user-select: none;
-  user-select: none;
-}
-
 :root {
   --bg: #0f1115;
   --surface: #171a21;
@@ -31,7 +22,16 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
 }
+.post-body,
+.post-body p {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
 
 body {
   font-family: 'Lato', sans-serif;
