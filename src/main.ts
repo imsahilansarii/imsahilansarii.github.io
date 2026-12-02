@@ -112,8 +112,14 @@ function renderHome() {
       }
 
       <footer class="footer">
-        <span>Built with TypeScript • <a href="https://t.me/imsahilansarii" target="_blank" rel="noopener">@imsahilansarii</a></span>
-      </footer>
+  <div class="footer-links">
+    ${SOCIALS.map(
+      (s) => `<a href="${s.url}" target="_blank" rel="noopener">${s.label}</a>`
+    ).join(' • ')}
+  </div>
+  <p style="margin-top: 8px;">Built with TypeScript • <a href="https://t.me/imsahilansarii" target="_blank" rel="noopener">@imsahilansarii</a></p>
+</footer>
+
     </div>
   `;
 
